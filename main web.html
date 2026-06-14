@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>KALUS ADVENTURE & SAFARI | Ultra-Premium Northern Tanzania Safari</title>
+    <meta name="description" content="Experience the ultimate Northern Tanzania safari with KALUS. Luxury lodges, expert guides, and bespoke itineraries in Serengeti, Ngorongoro & beyond.">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700;800;900&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background: #E8D5A3;
+            color: #2C2A24;
+            overflow-x: hidden;
+        }
+        
+        /* Premium Color Palette */
+        :root {
+            --gold: #C89D3C;
+            --gold-light: #E8C97A;
+            --savanna: #D4A373;
+            --acacia: #6B8C42;
+            --earth: #8B5A2B;
+            --night-sky: #1A2F2B;
+            --cream: #FEF9E6;
+            --sunset: #E76F51;
+        }
+        
+        /* Custom Animations */
+        @keyframes floatLuxury {
+            0%, 100% { transform: translateY(0px); }
+            50% { transform: translateY(-15px); }
+        }
+        @keyframes shimmerGold {
+            0% { background-position: -200% 0; }
+            100% { background-position: 200% 0; }
+        }
+        @keyframes revealLeft {
+            from { opacity: 0; transform: translateX(-80px); }
+            to { opacity: 1; transform: translateX(0); }
+        }
+        @keyframes revealRight {
+            from { opacity: 0; transform: translateX(80px); }
+            to { opacity: 1; transform: translateX(0); }
+        }
+        @keyframes glowPulse {
+            0% { box-shadow: 0 0 0 0 rgba(200, 157, 60, 0.5); }
+            70% { box-shadow: 0 0 0 20px rgba(200, 157, 60, 0); }
+            100% { box-shadow: 0 0 0 0 rgba(200, 157, 60, 0); }
+        }
+        
+        .container { max-width: 1400px; margin: 0 auto; padding: 0 2rem; }
+        
+        /* Premium Navbar */
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1.5rem 2.5rem;
+            background: rgba(26, 47, 43, 0.95);
+            backdrop-filter: blur(15px);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            border-bottom: 1px solid rgba(200, 157, 60, 0.3);
+            transition: all 0.3s;
+        }
+        .logo {
+            font-family: 'Playfair Display', serif;
+            font-size: 1.8rem;
+            font-weight: 800;
+            background: linear-gradient(135deg, #C89D3C, #E8C97A, #C89D3C);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            letter-spacing: -0.5px;
+        }
+        .logo span { font-size: 0.8rem; letter-spacing: 2px; display: block; background: none; -webkit-background-clip: unset; color: #E8C97A; }
+        .nav-links { display: flex; gap: 2.2rem; align-items: center; }
+        .nav-links a {
+            text-decoration: none;
+            font-weight: 500;
+            color: #FDF8F0;
+            transition: 0.3s;
+            letter-spacing: 0.5px;
+        }
+        .nav-links a:hover { color: var(--gold-light); }
+        .nav-cta {
+            background: var(--gold);
+            padding: 0.6rem 1.5rem;
+            border-radius: 40px;
+            color: #1A2F2B !important;
+            font-weight: 700 !important;
+        }
+        
+        /* Hero Section - Million Dollar Look */
+        .hero {
+            position: relative;
+            min-height: 85vh;
+            background: image-set("
+            
+            \"), url('https://picsum.photos/id/104/1920/1080') center/cover fixed;
+            border-radius: 0 0 3rem 3rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            margin-bottom: 3rem;
+            overflow: hidden;
+        }
+        
+        .hero-content { max-width: 800px; padding: 4rem 2rem; }
+        .hero h1 {
+            font-family: 'Playfair Display', serif;
+            font-size: 4.5rem;
+            font-weight: 800;
+            color: white;
+            background-color: #1A2F2B;
+            border-radius: 20px;
+        
+            
+            margin-bottom: 1rem;
+        
+            animation: floatLuxury 3s ease-in-out infinite;
+        }
+        .hero p { font-size: 1.2rem; color: #FDF8F0; margin-bottom: 2rem; }
+        .hero-badge {
+            display: inline-block;
+            background: rgba(200, 157, 60, 0.9);
+            padding: 0.5rem 1.5rem;
+            border-radius: 40px;
+            font-weight: 600;
+            margin-bottom: 1.5rem;
+        }
+        .btn-luxury {
+            background: var(--gold);
+            padding: 1rem 2.5rem;
+            border-radius: 50px;
+            font-weight: 700;
+            color: #1A2F2B;
+            text-decoration: none;
+            display: inline-block;
+            transition: 0.3s;
+            animation: glowPulse 2s infinite;
+            border: none;
+            cursor: pointer;
+            
+            font-size: 1rem;
+        }
+        .btn-luxury:hover { transform: scale(1.05); background: var(--gold-light); }
+        
+        .section-title {
+            font-family: 'Playfair Display', serif;
+            font-size: 2.5rem;
+            margin: 4rem 0 2rem;
+            position: relative;
+            display: inline-block;
+        }
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 0;
+            width: 60%;
+            height: 3px;
+            background: linear-gradient(90deg, var(--gold), transparent);
+        }
+        
+        .grid-premium { display: grid; grid-template-columns: repeat(auto-fit, minmax(350px, 1fr)); gap: 2rem; margin: 2rem 0; }
+        .premium-card {
+            background: white;
+            border-radius: 1.5rem;
+            overflow: hidden;
+            transition: all 0.5s cubic-bezier(0.2, 0.9, 0.4, 1.1);
+            box-shadow: 0 20px 35px -15px rgba(0,0,0,0.1);
+        }
+        .premium-card:hover { transform: translateY(-12px) scale(1.02); box-shadow: 0 30px 45px -15px rgba(0,0,0,0.2); }
+        .card-icon { font-size: 2.5rem; color: var(--gold); margin-bottom: 1rem; }
+        
+        .gallery-masonry { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 1.5rem; margin: 2rem 0; }
+        .gallery-item {
+            position: relative;
+            border-radius: 1.5rem;
+            overflow: hidden;
+            height: 280px;
+            cursor: pointer;
+        }
+        .gallery-item img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.6s; }
+        .gallery-item:hover img { transform: scale(1.1); }
+        .gallery-overlay {
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            right: 0;
+            background: linear-gradient(transparent, rgba(0,0,0,0.7));
+            padding: 1.5rem;
+            color: white;
+        }
+        
+        .builder-luxury {
+            background: linear-gradient(135deg, #1A2F2B, #2C4A3B);
+            border-radius: 2rem;
+            padding: 2.5rem;
+            margin: 3rem 0;
+            color: white;
+        }
+        .hotel-link { color: var(--gold-light); text-decoration: none; font-weight: 600; margin-right: 1rem; display: inline-block; }
+        .hotel-link:hover { text-decoration: underline; }
+        
+        .testimonial-card {
+            background: white;
+            border-radius: 1.5rem;
+            padding: 2rem;
+            box-shadow: 0 15px 30px rgba(0,0,0,0.05);
+        }
+        
+        footer {
+            background: #1A2F2B;
+            color: #FDF8F0;
+            padding: 3rem 2rem;
+            margin-top: 4rem;
+            border-radius: 2rem 2rem 0 0;
+        }
+        
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 2.5rem; }
+            .navbar { flex-direction: column; gap: 1rem; }
+            .container { padding: 0 1rem; }
+        }
+        
+        .itinerary-day {
+            background: rgba(255,255,255,0.1);
+            border-left: 4px solid var(--gold);
+            padding: 1rem;
+            margin: 1rem 0;
+            border-radius: 1rem;
+        }
+        #firstp{
+            color: #1A2F2B;
+        }
+    </style>
+</head>
+<body>
+
+<nav class="navbar">
+    <div class="logo">KALUS <span>ADVENTURE & SAFARI</span></div>
+    <div class="nav-links">
+        <a href="#home">Home</a><a href="#experiences">Experiences</a><a href="#gallery">Gallery</a>
+        <a href="#builder">Plan Safari</a><a href="#reviews">Reviews</a><a href="#contact">Contact</a>
+        <a href="#builder" class="nav-cta">Book Now</a>
+    </div>
+</nav>
+
+<section class="hero" id="home">
+    <div class="hero-content" data-aos="fade-up">
+        <div class="hero-badge"><i class="fas fa-crown"></i> Since 2020 · Tanzania's Finest</div>
+        <h1>Where the Wild Heart of Africa Beats</h1>
+        <p id="firstp">Bespoke safaris across Northern Tanzania's legendary parks — Serengeti, Ngorongoro, Tarangire. Experience luxury, authenticity, and the adventure of a lifetime.</p>
+        <a href="#builder" class="btn-luxury"><i class="fas fa-route"></i> Design Your Safari →</a>
+    </div>
+</section>
+
+<div class="container">
+    <!-- Premium Experiences Icons -->
+    <h2 class="section-title" id="experiences" data-aos="fade-right"><i class="fas fa-star-of-life" style="color: var(--gold);"></i> Signature Safaris</h2>
+    <div class="grid-premium" data-aos="fade-up">
+        <div class="premium-card" style="padding:2rem;"><div class="card-icon"><i class="fas fa-hot-air-balloon"></i></div><h3>Balloon Safari at Dawn</h3><p>Float over Serengeti plains with champagne breakfast. Witness the Great Migration from above.</p></div>
+        <div class="premium-card" style="padding:2rem;"><div class="card-icon"><i class="fas fa-hiking"></i></div><h3>Walking with Maasai</h3><p>Guided bush walks with legendary warriors. Learn ancient tracking & survival skills.</p></div>
+        <div class="premium-card" style="padding:2rem;"><div class="card-icon"><i class="fas fa-camera-retro"></i></div><h3>Big Five Photography</h3><p>Private vehicle, professional guide, prime locations for lions, leopards, elephants, rhinos, buffalos.</p></div>
+        <div class="premium-card" style="padding:2rem;"><div class="card-icon"><i class="fas fa-moon"></i></div><h3>Night Game Drives</h3><p>Spot nocturnal predators — leopards, hyenas, civets under the starry African sky.</p></div>
+    </div>
+
+    <!-- Gallery Masonry -->
+    <h2 class="section-title" id="gallery" data-aos="fade-right"><i class="fas fa-images"></i> Moments of Wonder</h2>
+    <div class="gallery-masonry" id="galleryContainer" data-aos="fade-up"></div>
+
+    <!-- Company Legacy -->
+    <div class="grid-premium" data-aos="fade-up" style="background: linear-gradient(135deg, #FFF8EE, #FFF); border-radius:2rem; padding:2rem; margin:2rem 0;">
+        <div><h3><i class="fas fa-timeline" style="color:var(--gold);"></i> Our Legacy</h3><p>Founded by legendary guide Jackson Kalus, we've curated over 5,000 private safaris. Proud members of Tanzania Association of Tour Operators.</p></div>
+        <div><h3><i class="fas fa-hand-holding-heart"></i> Our Promise</h3><p>Carbon-neutral operations, support for Maasai schools, and conservation of 50,000+ acres of wildlife corridor.</p></div>
+        <div><h3><i class="fas fa-award"></i> Awards</h3><p>World Travel Awards Winner 2023-2025 · Luxury Safari Operator of the Year</p></div>
+    </div>
+
+    <!-- PREMIUM ITINERARY BUILDER -->
+    <div id="builder" class="builder-luxury" data-aos="fade-up">
+        <h2 style="color: var(--gold-light);"><i class="fas fa-diamond"></i> Build Your Bespoke Northern Safari</h2>
+        <div id="regionNotice" style="background: rgba(200,157,60,0.2); padding:1rem; border-radius:1rem; margin:1rem 0;">
+            <i class="fas fa-check-circle" style="color:var(--gold);"></i> 🗺️ Your itinerary is limited to Northern Tanzania's iconic circuit: Serengeti, Ngorongoro, Tarangire, Manyara & Arusha.
+        </div>
+        <div id="parksListContainer" style="margin: 1rem 0;"></div>
+        <button id="addParkBtn" class="btn-luxury" style="margin-bottom:1rem;"><i class="fas fa-plus-circle"></i> + Add Northern Park</button>
+        
+        <div style="display: grid; grid-template-columns: 1fr 1fr; gap:1rem; margin:1rem 0;">
+            <div>
+                <label style="display:block; margin-bottom:0.5rem;"><i class="fas fa-bed"></i> Safari Style</label>
+                <select id="accomSelect" style="width:100%; padding:0.8rem; border-radius:1rem; background:white;">
+                    <option value="budget">🌿 Budget Camping </option>
+                    <option value="midrange" selected>🏕️ Midrange Lodge </option>
+                    <option value="luxury">🦁 Luxury Tented</option>
+                </select>
+                <div id="lodgingInfo" style="background: rgba(0,0,0,0.3); border-radius:1rem; padding:0.8rem; margin-top:0.5rem; font-size:0.8rem;"></div>
+            </div>
+            <div>
+                <label style="display:block; margin-bottom:0.5rem;"><i class="fas fa-users"></i> Travelers</label>
+                <input type="number" id="travelersCount" value="2" min="1" style="width:100%; padding:0.8rem; border-radius:1rem;">
+            </div>
+        </div>
+        
+        <button id="generateItineraryBtn" class="btn-luxury" style="width:100%; margin-top:0.5rem;"><i class="fas fa-map-marked-alt"></i> Generate Luxury Itinerary</button>
+        <button id="printItineraryBtn" class="btn-luxury" style="width:100%; margin-top:0.5rem; background: var(--savanna);"><i class="fas fa-print"></i> Print Your Safari Plan</button>
+        
+        <div style="margin-top:1rem; text-align:center; background:rgba(0,0,0,0.3); border-radius:1rem; padding:1rem;">
+            <strong>💰 Total Estimate (USD):</strong> <span id="previewTotal" style="font-size:1.8rem; color:var(--gold-light);">$0</span>
+            <div id="priceBreakdownText" style="font-size:0.75rem;"></div>
+        </div>
+    </div>
+    
+    <div style="background: white; border-radius: 2rem; padding: 2rem; margin: 2rem 0; box-shadow: 0 15px 35px rgba(0,0,0,0.05);" data-aos="fade-up">
+        <h2><i class="fas fa-sun-plane"></i> Your Northern Circuit Itinerary</h2>
+        <div id="itineraryOutput" style="max-height: 500px; overflow-y: auto;"></div>
+    </div>
+
+    <!-- Reviews Section -->
+    <div id="reviews" style="background: linear-gradient(135deg, #FEF9E6, #FFF); border-radius: 2rem; padding: 2rem; margin: 2rem 0;" data-aos="fade-up">
+        <h2><i class="fas fa-star" style="color:var(--gold);"></i> Guest Reviews · Google Rated 4.9</h2>
+        <div id="reviewsList" style="max-height: 300px; overflow-y: auto; margin-bottom: 2rem;"></div>
+        <div style="background: #FDF8F0; border-radius: 1.5rem; padding: 1.5rem;">
+            <h3><i class="fas fa-pen-fancy"></i> Share Your Safari Story</h3>
+            <div class="star-rating" id="starRatingWidget" style="display:flex; gap:8px; font-size:2rem; margin:10px 0;">
+                <i class="far fa-star" data-value="1"></i><i class="far fa-star" data-value="2"></i><i class="far fa-star" data-value="3"></i><i class="far fa-star" data-value="4"></i><i class="far fa-star" data-value="5"></i>
+            </div>
+            <input type="text" id="reviewerName" placeholder="Your name" style="width:100%; padding:0.8rem; border-radius:1rem; margin:10px 0;">
+            <textarea id="reviewText" rows="3" placeholder="Your experience with KALUS..." style="width:100%; padding:0.8rem; border-radius:1rem;"></textarea>
+            
+            <button id="submitReviewBtn" class="btn-luxury" style="margin-top:1rem;"><i class="fas fa-paper-plane"></i> Submit Review</button>
+        </div>
+        <div style="text-align:center; margin-top:1rem;" id="averageRatingDisplay">⭐ 0/5 · 0 reviews</div>
+    </div>
+
+    <!-- Contact -->
+    <div id="contact" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px,1fr)); gap:2rem; background: #1A2F2B; color: white; border-radius: 2rem; padding: 2rem; margin: 2rem 0;">
+        <div><h3><i class="fas fa-headset"></i> KALUS Concierge</h3><p><i class="fas fa-phone-alt"></i> +255 638 688 790</p><p><i class="fab fa-whatsapp"></i> +255 788 511 978</p><p>georgemonah84@gmail.com</p></div>
+        <div><h3><i class="fas fa-globe"></i> Official Website</h3><button id="visitCompanyBtn" style="background:var(--gold); border:none; padding:0.8rem 1.5rem; border-radius:40px; font-weight:bold; cursor:pointer;">www.kalusadventure.com</button></div>
+        <div><i class="fab fa-instagram fa-2x" style="margin-right:1rem;"></i> <i class="fab fa-facebook fa-2x" style="margin-right:1rem;"></i> <i class="fab fa-youtube fa-2x"></i><p>#KALUSAdventure</p></div>
+    </div>
+    <footer>© 2025 KALUS ADVENTURE & SAFARI — Africa's Finest Safari House | Conservation First | Luxury Redefined</footer>
+</div>
+
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>
+// ========== COMPLETE WEBSITE WITH WORKING LODGE LINKS ==========
+const parksDB = {
+    serengeti: { name: "Serengeti National Park", baseRate: 1.0, bestSeason: "Great Migration Jun-Oct", icon: "🦁" },
+    ngorongoro: { name: "Ngorongoro Crater", baseRate: 1.18, bestSeason: "Dry season Jun-Oct", icon: "🦏" },
+    tarangire: { name: "Tarangire National Park", baseRate: 0.95, bestSeason: "Elephant herds Jun-Nov", icon: "🐘" },
+    manyara: { name: "Lake Manyara", baseRate: 0.9, bestSeason: "Tree-climbing lions", icon: "🦁" },
+    arusha: { name: "Arusha National Park", baseRate: 0.85, bestSeason: "Year-round", icon: "🏔️" }
+};
+
+const lodgingDB = {
+    budget: { name: "Budget Camping", priceReason: "Public campsites, shared facilities, basic meals", lodges: [{ name: "Seronera Public Campsite", link: "https://www.tanzaniaparks.go.tz/campsites", type: "Camp" }] },
+    midrange: { name: "Midrange Lodge Safari", priceReason: "Comfortable lodges, ensuite bathrooms, pools, great value", lodges: [{ name: "Serengeti Heritage Camp", link: "https://www.serengetiheritage.com/", type: "Tented Lodge" }, { name: "Ngorongoro Farm House", link: "https://www.elewana.com/ngorongorofarmhouse/", type: "Lodge" }] },
+    luxury: { name: "Ultra-Luxury Tented", priceReason: "Private butlers, gourmet dining, exclusive wildlife locations", lodges: [{ name: "&Beyond Serengeti Under Canvas", link: "https://www.andbeyond.com/luxury-africa-camps/serengeti-under-canvas/", type: "Mobile Camp" }, { name: "Four Seasons Safari Lodge", link: "https://www.fourseasons.com/serengeti/", type: "Ultra Luxury" }] }
+};
+
+const accomPrices = { budget: 85, midrange: 180, luxury: 350 };
+
+let itineraryParks = [{ parkId: 'serengeti', days: 2 }, { parkId: 'ngorongoro', days: 2 }];
+
+function renderParkSelectors() {
+    const container = document.getElementById('parksListContainer');
+    if (!container) return;
+    container.innerHTML = '';
+    itineraryParks.forEach((item, idx) => {
+        const div = document.createElement('div'); div.className = 'park-entry'; div.style.display = 'flex'; div.style.gap = '10px'; div.style.margin = '10px 0'; div.style.background = 'rgba(255,255,255,0.15)'; div.style.padding = '10px'; div.style.borderRadius = '1rem';
+        const sel = document.createElement('select'); sel.style.padding = '8px'; sel.style.borderRadius = '1rem';
+        for (let [k, p] of Object.entries(parksDB)) { const opt = document.createElement('option'); opt.value = k; opt.textContent = `${p.icon} ${p.name}`; if (item.parkId === k) opt.selected = true; sel.appendChild(opt); }
+        const daysInp = document.createElement('input'); daysInp.type = 'number'; daysInp.min = 1; daysInp.max = 6; daysInp.value = item.days; daysInp.style.width = '80px'; daysInp.style.padding = '8px'; daysInp.style.borderRadius = '1rem';
+        const rm = document.createElement('button'); rm.innerHTML = '<i class="fas fa-trash"></i>'; rm.style.background = '#b64516'; rm.style.border = 'none'; rm.style.padding = '8px 12px'; rm.style.borderRadius = '1rem'; rm.style.cursor = 'pointer';
+        sel.onchange = () => { itineraryParks[idx].parkId = sel.value; renderParkSelectors(); updatePreviewTotal(); };
+        daysInp.onchange = () => { itineraryParks[idx].days = parseInt(daysInp.value) || 1; renderParkSelectors(); updatePreviewTotal(); };
+        rm.onclick = () => { itineraryParks.splice(idx, 1); if(itineraryParks.length === 0) itineraryParks.push({ parkId: 'serengeti', days: 2 }); renderParkSelectors(); updatePreviewTotal(); };
+        div.appendChild(sel); div.appendChild(document.createTextNode(' Days: ')); div.appendChild(daysInp); div.appendChild(rm);
+        container.appendChild(div);
+    });
+}
+
+function updateLodgingInfo() {
+    const type = document.getElementById('accomSelect')?.value || 'midrange';
+    const data = lodgingDB[type];
+    const container = document.getElementById('lodgingInfo');
+    if (container && data) {
+        container.innerHTML = `<strong>${data.name}</strong><br>${data.priceReason}<br>🔗 ${data.lodges.map(l => `<a href="${l.link}" target="_blank" class="hotel-link">🏨 ${l.name}</a>`).join('')}`;
+    }
+}
+
+function calculateTotalWithBreakdown() {
+    let travelers = Math.max(1, parseInt(document.getElementById('travelersCount')?.value) || 1);
+    let accom = document.getElementById('accomSelect')?.value || 'midrange';
+    let dailyBase = accomPrices[accom];
+    let total = 0, breakdown = [];
+    itineraryParks.forEach(p => { let mult = parksDB[p.parkId]?.baseRate || 1; let daily = dailyBase * mult; let parkTotal = daily * p.days * travelers; total += parkTotal; breakdown.push(`${parksDB[p.parkId]?.name}: ${p.days}d × $${Math.round(daily)} × ${travelers}p = $${Math.round(parkTotal)}`); });
+    return { total: Math.round(total), breakdown };
+}
+
+function updatePreviewTotal() {
+    let { total, breakdown } = calculateTotalWithBreakdown();
+    document.getElementById('previewTotal').innerText = `$${total.toLocaleString()} USD`;
+    document.getElementById('priceBreakdownText').innerHTML = breakdown.join('<br>');
+    updateLodgingInfo();
+}
+
+function generateFullItinerary() {
+    let out = document.getElementById('itineraryOutput');
+    let { total } = calculateTotalWithBreakdown();
+    let day = 1, html = `<h3><i class="fas fa-flag-checkered"></i> Your Bespoke KALUS Northern Safari</h3>`;
+    itineraryParks.forEach(p => {
+        let pk = parksDB[p.parkId];
+        html += `<div class="itinerary-day"><strong>${pk.icon} ${pk.name}</strong> – ${p.days} days<br>`;
+        for (let i = 1; i <= p.days; i++) {
+            let act = i === 1 ? "Arrival + afternoon game drive" : (i === p.days ? "Morning safari & scenic transfer" : "Full day game drive");
+            html += `<div style="margin-left:1rem; border-left:2px solid #C89D3C; padding-left:10px;"><i class="fas fa-sun"></i> Day ${day++}: ${act}</div>`;
+        }
+        html += `<small>🌿 Best season: ${pk.bestSeason}</small></div>`;
+    });
+    let lodgeType = lodgingDB[document.getElementById('accomSelect')?.value || 'midrange'];
+    html += `<div style="background:#FDF8F0; padding:1.5rem; border-radius:1.5rem; margin-top:1.5rem;">
+        <strong>💰 Total Investment: $${total.toLocaleString()} USD</strong><br>
+        <small>Includes: Park fees, ${lodgeType?.name}, full-board, safari vehicle, professional guide, airport transfers.</small><br><br>
+        <strong>🏨 Recommended Lodges with direct booking links:</strong><br>
+        ${lodgeType?.lodges.map(l => `• <a href="${l.link}" target="_blank" style="color:#C89D3C;">${l.name}</a> (${l.type})`).join('<br>') || 'Contact us for personalized recommendations.'}
+        <br><br><i class="fas fa-globe-africa"></i> All rates in USD. Prices subject to seasonality.
+    </div>`;
+    out.innerHTML = html;
+}
+
+// Reviews
+let reviews = JSON.parse(localStorage.getItem('kalus_reviews_premium')) || [];
+let currentRating = 0;
+function renderReviews() {
+    let container = document.getElementById('reviewsList'), avgSpan = document.getElementById('averageRatingDisplay');
+    if (!container) return;
+    if (reviews.length === 0) { container.innerHTML = '<div style="padding:1rem;">⭐ Be the first to review KALUS!</div>'; avgSpan.innerHTML = '⭐ 0/5 · 0 reviews'; return; }
+    let sum = 0; container.innerHTML = '';
+    reviews.forEach(rev => { sum += rev.rating; let stars = Array(rev.rating).fill('<i class="fas fa-star"></i>').join('') + Array(5 - rev.rating).fill('<i class="far fa-star"></i>').join('');
+        container.innerHTML += `<div style="background:white; border-radius:1rem; padding:1rem; margin-bottom:1rem; border-left:4px solid #C89D3C;"><div>${stars}</div><strong>${rev.name}</strong> <span style="color:#C89D3C;">· ${rev.date}</span><p>${rev.text}</p></div>`;
+    });
+    let avg = sum / reviews.length; avgSpan.innerHTML = `⭐ ${avg.toFixed(1)}/5 · ${reviews.length} reviews · Google Rated`;
+}
+function initStarWidget() {
+    let stars = document.querySelectorAll('#starRatingWidget i');
+    function update(v) { stars.forEach((s, i) => { if (i < v) { s.classList.remove('far'); s.classList.add('fas'); s.style.color = '#FFB400'; } else { s.classList.remove('fas'); s.classList.add('far'); s.style.color = '#ccc'; } }); currentRating = v; }
+    stars.forEach(s => s.addEventListener('click', (e) => update(parseInt(s.getAttribute('data-value'))))); update(0);
+}
+document.getElementById('submitReviewBtn')?.addEventListener('click', () => {
+    let name = document.getElementById('reviewerName').value.trim(), text = document.getElementById('reviewText').value.trim();
+    if (currentRating === 0) { alert("Select a star rating"); return; }
+    if (!text) { alert("Write your review"); return; }
+    reviews.unshift({ rating: currentRating, name: name || "Kalus Guest", text: text, date: new Date().toLocaleDateString() });
+    localStorage.setItem('kalus_reviews_premium', JSON.stringify(reviews)); renderReviews();
+    document.getElementById('reviewerName').value = ''; document.getElementById('reviewText').value = ''; currentRating = 0; initStarWidget();
+    alert("Thank you! Your review helps future travelers.");
+});
+
+// Gallery
+const galleryImages = ["https://picsum.photos/id/104/600/450", "https://picsum.photos/id/145/600/450", "https://picsum.photos/id/129/600/450", "https://picsum.photos/id/99/600/450", "https://picsum.photos/id/169/600/450", "https://picsum.photos/id/15/600/450"];
+const galleryTitles = ["Balloon Safari", "Ngorongoro Crater", "Maasai Warriors", "Elephant Herd", "Lion Pride", "Sunset Safari"];
+function loadGallery() {
+    let container = document.getElementById('galleryContainer');
+    if (container) container.innerHTML = galleryImages.map((img, i) => `<div class="gallery-item"><img src="${img}" alt="Safari"><div class="gallery-overlay"><h4>${galleryTitles[i]}</h4></div></div>`).join('');
+}
+
+// Event binding
+document.getElementById('addParkBtn')?.addEventListener('click', () => { itineraryParks.push({ parkId: 'tarangire', days: 1 }); renderParkSelectors(); updatePreviewTotal(); });
+document.getElementById('generateItineraryBtn')?.addEventListener('click', () => { generateFullItinerary(); updatePreviewTotal(); });
+document.getElementById('travelersCount')?.addEventListener('input', () => { updatePreviewTotal(); generateFullItinerary(); });
+document.getElementById('accomSelect')?.addEventListener('change', () => { updatePreviewTotal(); generateFullItinerary(); });
+document.getElementById('printItineraryBtn')?.addEventListener('click', () => { let w = window.open('', '_blank'); w.document.write('<html><head><title>KALUS Itinerary</title></head><body>' + document.getElementById('itineraryOutput').innerHTML + '</body></html>'); w.print(); });
+document.getElementById('visitCompanyBtn')?.addEventListener('click', () => window.open('https://www.kalusadventure.com', '_blank'));
+
+function init() {
+    loadGallery(); renderParkSelectors(); updatePreviewTotal(); generateFullItinerary(); renderReviews(); initStarWidget();
+    AOS.init({ duration: 800, once: true, offset: 100 });
+}
+init();
+</script>
+</body>
+</html>
